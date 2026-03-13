@@ -12,3 +12,5 @@ const inventory = [
 ];
 
 console.log(getLowStockItems(inventory, 5));
+//the main goal of the code is to print lessthen or equal to the threshold
+//then it sorts into acsending order according to the stock available and print the low stock item
